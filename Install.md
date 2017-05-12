@@ -7,6 +7,6 @@
 3. Todas las consultas al framework pasan por index.php, esto se hace gracias al archivo .htaccess, por defecto viene preparado para que funciones si el framework se encuentra en (servidor local o web)/ci-bus/
 Si lo tienes en otra carpeta deberás editar el .htaccess para que funcione, sino la página quedará en blanco.
 
-4. Configuración base de datos, controlador que carga por defecto, título de la página y otras configuraciones se encuentran en /core/config.php
+4. Configura la base de datos mysql, controlador que carga por defecto, título de la página y otras configuraciones opcionales en el archivo /core/config.php
 
 Con todo esto ya tendremos ci-bus preparado para desarrollar.
