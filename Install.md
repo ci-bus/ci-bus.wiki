@@ -7,7 +7,7 @@
 3. Todas las consultas al framework pasan por index.php, esto se hace gracias al archivo .htaccess, por defecto viene preparado para que funciones si el framework se encuentra en (servidor local o web)/ci-bus/
 Si lo tienes en otra carpeta deberás editar el .htaccess para que funcione, sino la página quedará en blanco.
 
-`RewriteRule ^(.*)$ _**/ci-bus**_/index.php?/$1 [L]`
+RewriteRule ^(.*)$ _**/ci-bus/**_index.php?/$1 [L]
 
 4. Configuración base de datos, controlador que carga por defecto, título de la página y otras configuraciones se encuentran en /core/config.php
 
