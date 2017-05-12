@@ -1,6 +1,6 @@
 1. Descargar el .zip con el contenido del framework
 
-[Click para descargar aquí](https://www.gotorave.com/ci-bus.zip)
+[Click aquí para descargar](https://www.gotorave.com/ci-bus.zip)
 
 2. Descomprime el contenido del .zip en una carpeta de tu servidor local o web
 
