@@ -1,22 +1,34 @@
 Imaginemos que queremos crear una app que se llama **test**
 
-Lo primero será crear una carpeta llamada test en /module/
+__[ Creación de carpetas ]__
 
-Dentro de ésta crearemos las carpetas para los controllers, views y stores
+Crear una carpeta llamada test en `/module/`
+
+Crea las carpetas controller, view, component y store dentro de test
 
 `/module/test/controller`
 `/module/test/store`
 `/module/test/view`
+`/module/test/view/component`
 
-Dentro de controller crearemos un archivo .js que será un controlador
+__[ Controller ]__
+
+Dentro de controller crea un archivo .js que será un controlador, contendrá todas las funciones javascript necesarias y se ocupará de tareas como cargar vistas, stores y enviar datos de formularios.
 
 `/module/test/controller/test.js`
 
-Dentro de view crearemos un archivo .js que será nuestra una vista
+__[ View ]__
+
+Dentro de view crea un archivo .js que será una vista, éstas contienen las definiciones de componentes que al ser cargadas se convierten en elementos html
 
 `/module/test/view/testView.js`
 
-Dentro de store crearemos un archivo .php que será un store, podrá hacer consultas a la base de datos y devolver los datos para ser leídos por el controlador y las vistas.
+__[ Store ]__
+
+Dentro de store crea un archivo .php que será un store, podrá hacer consultas a la base de datos y devolver los datos para ser leídos por el controlador y las vistas.
 
 `/module/test/store/testStore.php`
 
+__[ Component ]__
+
+Dentro de view/component crea un archivo .js que será un componente, si hay un componente muy utilizado como un marco para imagenes en toda la app se puede crear un componente para que el código sea reutilizable
