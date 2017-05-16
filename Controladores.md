@@ -4,8 +4,6 @@ Los controladores se encuentran en la carpeta controller, dentro de la carpeta d
 
 `module/test/controller/test.js`
 
-Con el contenido:
-
     cb.define({
         xtype: 'controller',
         name: 'test',
