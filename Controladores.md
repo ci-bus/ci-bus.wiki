@@ -17,7 +17,7 @@ Para que este controlador sea el que cargue por defecto hay que editar `/core/co
 
 La función __onLoad__ se ejecuta cuando el controlador ha sido cargado, __es buen momento para cargar store y view__
 
-Para cargar vistas podemos usar la función load de ci-bus ejemplo:
+Para cargar vistas podemos usar la función load de ci-bus
 
     cb.load('view', 'test', 'test', function(){
         alert('Vista cargada');
@@ -33,7 +33,7 @@ Info parámetros
 
 `4º = función callback`
 
-Para cargar varias vistas, stores, etc al mismo tiempo podemos hacer
+Para cargar varias vistas, stores, etc al mismo tiempo ejecutar
 
     cb.load([
         ['store', 'test', 'test'],
@@ -63,10 +63,11 @@ Dentro del controlador puedes definir todas las funciones que quieras
         }
     })
 
-Para ejecutar una función dentro de un controlador, por ejemplo cuando hacemos click en un botón, se hace ejecutando
+Para ejecutar una función dentro de un controlador, por ejemplo cuando hacemos click en un botón, ejecuta
+
 `cb.ctr('test', 'persof1')`
 
-Info parámetros:
+Info parámetros
 
 `1º = 'nombre_del_controlador'`
 
