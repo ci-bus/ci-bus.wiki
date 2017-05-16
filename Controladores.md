@@ -15,7 +15,7 @@ Los controladores se encuentran en la carpeta controller, dentro de la carpeta d
 
 Para que este controlador sea el que cargue por defecto hay que editar `/core/config.php`
 
-La función __onLoad__ se ejecuta cuando el controlador ha sido cargado, es __buen momento para cargar store y view__
+La función __onLoad__ se ejecuta cuando el controlador ha sido cargado, __es buen momento para cargar store y view__
 
 Para cargar vistas podemos usar la función load de ci-bus ejemplo:
 
