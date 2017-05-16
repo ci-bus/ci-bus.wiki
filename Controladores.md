@@ -1,4 +1,4 @@
-Información sobre controladores
+__[ Información sobre controladores ]__
 
 Los controladores se encuentran en la carpeta controller, dentro de la carpeta del modulo y debe ser un .js, ejemplo:
 
