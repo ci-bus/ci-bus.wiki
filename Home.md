@@ -1,4 +1,4 @@
-Bienvenido a la wiki de Ci-bus.
+__[ Bienvenido a la wiki de Ci-bus ]__
 
 Para hacer un donativo apollando el desarrollo de este framework haga click en el siguiente enlace
 
