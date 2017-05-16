@@ -1,1 +1,73 @@
 Información sobre controladores
+
+Los controladores se encuentran en la carpeta controller, dentro de la carpeta del modulo y debe ser un .js, ejemplo:
+
+`module/test/controller/test.js`
+
+    cb.define({
+        xtype: 'controller',
+        name: 'test',
+
+        onLoad: function(){
+            alert('Controlador cargado');
+        }
+    })
+
+Para que este controlador sea el que cargue por defecto hay que editar `/core/config.php`
+
+La función __onLoad__ se ejecuta cuando el controlador ha sido cargado, es __buen momento para cargar stores y vistas__
+
+Para cargar vistas podemos usar la función load de ci-bus ejemplo:
+
+    cb.load('view', 'test', 'test', function(){
+        alert('Vista cargada');
+    })
+
+Info parámetros
+
+`1º = 'view', 'controller', 'store' o 'component'`
+
+`2º = 'nombre_del_modulo'`
+
+`3º = 'nombre_de_la_vista'`
+
+`4º = función callback`
+
+Para cargar varias vistas, stores, etc al mismo tiempo podemos hacer
+
+    cb.load([
+        ['store', 'test', 'test'],
+        ['view', 'test']
+    ], function(){
+        alert('Grupo cargado');
+    });
+
+Si no se pasa ningún parámetro para el nombre del archivo (3º parámetro) por defecto toma el nombre del modulo.
+
+Dentro del controlador puedes definir todas las funciones que quieras
+
+    cb.define({
+        xtype: 'controller',
+        name: 'test',
+
+        onLoad: function(){
+            alert('Controlador cargado');
+        },
+
+        persof1: function(){
+            alert('persof1');
+        },
+
+        persof2: function(){
+            alert('persof2');
+        }
+    })
+
+Para ejecutar una función dentro de un controlador, por ejemplo cuando hacemos click en un botón, se hace ejecutando
+`cb.ctr('test', 'persof1')`
+
+Info parámetros:
+
+`1º = 'nombre_del_controlador'`
+
+`2º = 'nombre_de_la_funcion'`
