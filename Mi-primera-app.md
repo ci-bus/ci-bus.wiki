@@ -31,4 +31,6 @@ Dentro de store crea un archivo .php que será un store, podrá hacer consultas 
 
 __[ Component ]__
 
-Dentro de view/component crea un archivo .js que será un componente, si hay un componente muy utilizado como un marco para imagenes en toda la app se puede crear un componente para que el código sea reutilizable
+Dentro de view/component crea un archivo .js que será un component, si hay un elemento como un marco para imagenes muy utilizado en toda la app se puede crear un component para que el código sea reutilizable
+
+`/module/test/view/component/testComponent.js`
