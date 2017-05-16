@@ -41,7 +41,7 @@ Para cargar varias vistas, stores, etc al mismo tiempo ejecutar
         ['store', 'test', 'test'],
         ['view', 'test']
     ], function(){
-        alert('Grupo cargado');
+        alert('Store y view cargado');
     });
 
 Si no se pasa ningún parámetro para el nombre del archivo (3º parámetro) por defecto toma el nombre del modulo.
