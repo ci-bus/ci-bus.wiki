@@ -31,7 +31,7 @@ Info parámetros
 
 `2º = 'nombre_del_modulo'`
 
-`3º = 'nombre_de_la_vista'`
+`3º = 'nombre_del_archivo'`
 
 `4º = función callback`
 
