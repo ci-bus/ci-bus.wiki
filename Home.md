@@ -10,4 +10,4 @@ https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=WBPDLUN6JUY
 
 [2. Mi primera app](https://github.com/ci-bus/ci-bus/wiki/Mi-primera-app)
 
-[3. Controladores]()
+[3. Controladores](https://github.com/ci-bus/ci-bus/wiki/Controladores)
