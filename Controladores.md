@@ -74,3 +74,5 @@ Info parámetros
 `1º = 'nombre_del_controlador'`
 
 `2º = 'nombre_de_la_funcion'`
+
+`3º = 'parametros'`
