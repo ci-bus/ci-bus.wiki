@@ -9,8 +9,8 @@ Las vistas se encuentran en la carpeta view, dentro de la carpeta del modulo, el
         name: 'test',
         appendTo: 'body',
 
-        onLoad: function(){
-            alert('Vista cargada');
+        onload: function(){
+            alert('View loaded!');
         },
 
         items: [{
