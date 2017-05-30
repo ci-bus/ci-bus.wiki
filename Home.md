@@ -9,3 +9,5 @@ Apolla el desarrollo de este framework [Click aquí para hacer un donativo](http
 [2. Mi primera app](https://github.com/ci-bus/ci-bus/wiki/Mi-primera-app)
 
 [3. Controladores](https://github.com/ci-bus/ci-bus/wiki/Controladores)
+
+[4. Vistas](https://github.com/ci-bus/ci-bus/wiki/Vistas)
