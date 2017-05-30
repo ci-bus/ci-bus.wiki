@@ -5,3 +5,5 @@
 [Mi primera app](https://github.com/ci-bus/ci-bus/wiki/Mi-primera-app)
 
 [Controladores](https://github.com/ci-bus/ci-bus/wiki/Controladores)
+
+[Vistas](https://github.com/ci-bus/ci-bus/wiki/Vistas)
