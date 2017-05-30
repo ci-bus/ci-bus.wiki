@@ -8,7 +8,7 @@ Los controladores se encuentran en la carpeta controller, dentro de la carpeta d
         xtype: 'controller',
         name: 'test',
 
-        onLoad: function(){
+        onload: function(){
             alert('Controlador cargado');
         }
     })
@@ -52,7 +52,7 @@ Dentro del controlador puedes definir todas las funciones que quieras
         xtype: 'controller',
         name: 'test',
 
-        onLoad: function(){
+        onload: function(){
             alert('Controlador cargado');
         },
 
