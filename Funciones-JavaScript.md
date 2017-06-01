@@ -20,7 +20,7 @@
 * `Ejemplo` cb.send('form_name', 'test_module', 'test_store', function(){ alert('Formulario enviado'); })
 
 ### cb.load()
-* `Parámetros` 1. Tipo = 'view' || 'store' || 'controller' || 'component', 2. Nombre del modulo, 3. Nombre del archivo, 4. Variable para pasarle(opcional), 5. Callback function
+* `Parámetros` 1. Tipo = 'view' || 'store' || 'controller' || 'component', 2. Nombre del modulo, 3. Nombre del archivo, 4. Variable para pasarle(opcional), 5. Callback function(opcional)
 * `Acción` Carga un archivo del modulo
 * `Ejemplo` cb.load('store', 'test_module', 'test_filename', {id: 3}, function(){ alert('Archivo cargado') })
 * `Más información` En el nombre del archivo no se pone el subfijo View, Component o Store
