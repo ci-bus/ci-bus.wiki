@@ -1,4 +1,4 @@
-# **Funciones JavaScript**
+# **Funciones JavaScript Ci-bus**
 
 ### cb.autoname()
 * `Parámetros` Ninguno
