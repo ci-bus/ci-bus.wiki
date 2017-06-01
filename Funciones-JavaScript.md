@@ -18,3 +18,12 @@
 * `Parámetros` 1. Nombre formulario html, 2. Nombre module, 3. Nombre store, 4. Callback function
 * `Acción` Envía los datos de un formulario a un store
 * `Ejemplo` cb.send('form_name', 'test_module', 'test_store', function(){ alert('Formulario enviado'); })
+
+### cb.load()
+* `Parámetros` 1. Tipo = 'view' || 'store' || 'controller' || 'component', 2. Nombre del modulo, 3. Nombre del archivo, 4. Variable para pasarle(opcional), 5. Callback function
+* `Acción` Carga un archivo del modulo
+* `Ejemplo` cb.load('controller', 'test_module', 'test_filename', {}, function(){ alert('Archivo cargado') })
+* `Más información` En el nombre del archivo no se pone el subfijo View, Component o Store
+
+### cb.loadAll()
+* ``
