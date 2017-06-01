@@ -6,7 +6,6 @@
 
 ### cb.ctr()
 * `Parámetros` 1 Nombre del controlador, 2 Nombre de la función, 3 Parámetro
-* `Return` No devuelve nada
 * `Acción` Ejecuta una función de un controlador
 * `Ejemplo` cb.ctr('test_controller', 'test_function', {a: 1, b: 2, c: 'tres'});
 
@@ -14,3 +13,8 @@
 * `Parámetros` 1 Tipo = 'view' || 'store' || 'controller' || 'component', 2 Nombre, 3 Dato a coger(opcional)
 * `Return` Puede devolver un objeto, array o función según los parámetros que le pasemos
 * `Ejemplo` cb.get('view', 'test_view', 'items');
+
+### cb.send()
+* `Parámetros` 1. Nombre formulario html, 2. Nombre module, 3. Nombre store, 4. Callback function
+* `Acción` Envía los datos de un formulario a un store
+* `Ejemplo` cb.send('form_name', 'test_module', 'test_store', function(){ alert('Formulario enviado'); })
