@@ -9,3 +9,8 @@
 * `Return` No devuelve nada
 * `Acción` Ejecuta una función de un controlador
 * `Ejemplo` cb.ctr('test_controller', 'test_function', {a: 1, b: 2, c: 'tres'});
+
+### cb.get()
+* `Parámetros` 1 Tipo = 'view' || 'store' || 'controller' || 'component', 2 Nombre, 3 Dato a coger(opcional)
+* `Return` Puede devolver un objeto, array o función según los parámetros que le pasemos
+* `Ejemplo` cb.get('view', 'test_view', 'items');
