@@ -30,6 +30,4 @@
 * `Ejemplo` cb.loadAll([<br>
 &nbsp;&nbsp;&nbsp;&nbsp;['store', 'test_module', 'test_filename'],<br>
 &nbsp;&nbsp;&nbsp;&nbsp;['store', 'test_module', 'test_filename2']<br>
-], function(){<br>
-&nbsp;&nbsp;&nbsp;&nbsp;alert('Todo cargado');<br>
-});
+], function(){ alert('Todo cargado'); });
