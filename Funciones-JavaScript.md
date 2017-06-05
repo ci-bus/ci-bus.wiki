@@ -28,6 +28,8 @@
 ### cb.loadAll()
 * El funcionamiento es el mismo que cb.load(), con la diferencia que puedes cargar mas de un archivo en una sola llamada
 * `Ejemplo` cb.loadAll([<br>
-['store', 'test_module', 'test_filename'],<br>
-['store', 'test_module', 'test_filename2']<br>
-], function(){ alert('Todo cargado'); });
+&nbsp;&nbsp;&nbsp;&nbsp;['store', 'test_module', 'test_filename'],<br>
+&nbsp;&nbsp;&nbsp;&nbsp;['store', 'test_module', 'test_filename2']<br>
+], function(){<br>
+&nbsp;&nbsp;&nbsp;&nbsp;alert('Todo cargado');<br>
+});
