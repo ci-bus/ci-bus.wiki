@@ -31,3 +31,18 @@
 &nbsp;&nbsp;&nbsp;&nbsp;['store', 'test_module', 'test_filename'],<br>
 &nbsp;&nbsp;&nbsp;&nbsp;['store', 'test_module', 'test_filename2']<br>
 ], function(){ alert('Todo cargado'); });
+
+### cb.loadLineal()
+* El funcionamiento es el mismo que cb.loadAll(), con la diferencia de que hará una consulta ajax por cada archivo que se quiera cargar, asegurando al 100% que los archivos serán cargados en orden.
+
+### cb.define()
+* `Parámetros` 1. Objeto con definiciones
+* `Acción` Crea un controlador, store, vista o componente de vista
+* `Ejemplos` Controller View Store
+
+### cb.setDinamicValue()
+* `Parámetros` 1. Objeto a modificar, 2. Nombre atributo, 3. Valor atributo, 4. Niveles
+* `Acción` Modifica un valor en un objeto, a él y a sus items hasta X niveles definidos
+* `Return` Devuelve el objeto modificado
+* `Ejemplo` cb.setDinamicValue()
+
