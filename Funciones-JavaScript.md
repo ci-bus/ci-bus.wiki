@@ -92,7 +92,7 @@ cb.loadAll([<br>
 ### cb.render()
 * `Parámetros` 1. Objeto (view), 2. Callback function
 * `Acción` Renderiza las definiciones de los items y ejecuta la callback function al terminar
-* `Ejemplo` cb.render({ items: { renderTo: 'body', text: 'Prueba'}}, function(){ alert('rendered'); })
+* `Ejemplo` cb.render({items: {renderTo: 'body', text: 'Prueba'}}, function(){ alert('rendered');})
 
 
 
