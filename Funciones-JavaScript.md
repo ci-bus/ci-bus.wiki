@@ -27,7 +27,8 @@
 
 ### cb.loadAll()
 * El funcionamiento es el mismo que cb.load(), con la diferencia que puedes cargar mas de un archivo en una sola llamada
-* `Ejemplo` cb.loadAll([<br>
+* `Ejemplo`<br>
+cb.loadAll([<br>
 &nbsp;&nbsp;&nbsp;&nbsp;['store', 'test_module', 'test_filename'],<br>
 &nbsp;&nbsp;&nbsp;&nbsp;['store', 'test_module', 'test_filename2']<br>
 ], function(){ alert('Todo cargado'); });
@@ -46,7 +47,7 @@
 * `Ejemplo` <br>cb.setDinamicValue({<br>
 &nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div',<br>
 &nbsp;&nbsp;&nbsp;&nbsp;items: {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div',<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;items: {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div'<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
@@ -57,10 +58,18 @@
 &nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div',<br>
 &nbsp;&nbsp;&nbsp;&nbsp;padding: 20,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;items: {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div',<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;padding: 20,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;items: {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div'<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }
+
+### cb.setMissingDinamicValue()
+* `Info` Esta función es igual a `cb.setDinamicValue()` con la diferencia de que no reemplaza valores ya asignados, ci-bus la usa para aplicar los defaults a los items hijos
+
+### cb.storeSet()
+* `Parámetros` 1. Elemento html o puntero, valor
+* `Acción` Si es un input aplica el valor como `value` sino, lo aplica como html
+* `Ejemplo` cb.storeSet('#id-elemento', 'example')
