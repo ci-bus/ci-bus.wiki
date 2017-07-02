@@ -70,6 +70,35 @@ cb.loadAll([<br>
 * `Info` Esta función es igual a `cb.setDinamicValue()` con la diferencia de que no reemplaza valores ya asignados, ci-bus la usa para aplicar los defaults a los items hijos
 
 ### cb.storeSet()
-* `Parámetros` 1. Elemento html o puntero, valor
+* `Parámetros` 1. Elemento html o puntero, 2. Valor o elemento html
 * `Acción` Si es un input aplica el valor como `value` sino, lo aplica como html
 * `Ejemplo` cb.storeSet('#id-elemento', 'example')
+
+### cb.setConfig()
+* `Parámetros` 1. Nombre config, 2. Valor config
+* `Acción` Guarda un valor de configuración hasta que se recarga la página
+* `Ejemplo` cb.setConfig('lang', {title: 'Español', sg: 'es'})
+
+### cb.getConfig()
+* `Parámetros` 1. Nombre config, 2. Nombre subconfig (opcional)
+* `Acción` Devuelve un valor de configuración
+* `Ejemplo` cb.getConfig('lang', 'sg')
+
+### cb.delConfig()
+* `Parámetros` 1. Nombre config, 2. Nombre subconfig (opcional)
+* `Acción` Elimina un valor de configuración
+* `Ejemplo` cb.delConfig('lang')
+
+### cb.render()
+* `Parámetros` 1. Objeto (view), 2. Callback function
+* `Acción` Renderiza las definiciones de los items y ejecuta la callback function al terminar
+* `Ejemplo` cb.render({ items: { renderTo: 'body', text: 'Prueba'}}, function(){ alert('rendered'); })
+
+
+
+
+
+
+
+
+
