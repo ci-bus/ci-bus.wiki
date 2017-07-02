@@ -43,6 +43,24 @@
 ### cb.setDinamicValue()
 * `Parámetros` 1. Objeto a modificar, 2. Nombre atributo, 3. Valor atributo, 4. Niveles
 * `Acción` Modifica un valor en un objeto, a él y a sus items hasta X niveles definidos
-* `Return` Devuelve el objeto modificado
-* `Ejemplo` cb.setDinamicValue()
+* `Ejemplo` <br>cb.setDinamicValue({<br>
+&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;items: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;items: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+}, 'padding', 20, 1)
 
+* `Return` {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;padding: 20,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;items: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;padding: 20,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;items: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+}
