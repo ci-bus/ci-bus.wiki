@@ -67,7 +67,7 @@ cb.loadAll([<br>
 }
 
 ### cb.setMissingDinamicValue()
-* `Info` Esta función es igual a `cb.setDinamicValue()` con la diferencia de que no reemplaza valores ya asignados, ci-bus la usa para aplicar los defaults a los items hijos
+* `Info` Esta función es igual a `cb.setDinamicValue()` con la diferencia de que no reemplaza valores ya asignados
 
 ### cb.storeSet()
 * `Parámetros` 1. Elemento html o puntero, 2. Valor o elemento html
