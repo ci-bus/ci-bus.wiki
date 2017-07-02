@@ -94,9 +94,23 @@ cb.loadAll([<br>
 * `Acción` Renderiza las definiciones de los items y ejecuta la callback function al terminar
 * `Ejemplo` cb.render({items: {renderTo: 'body', text: 'Prueba'}}, function(){ alert('rendered');})
 
+### cb.extend()
+* `Parámetros` 1. Objeto , 2. Objeto
+* `Acción` Extiende un objeto a `solo 1 nivel`
+* `Ejemplo` cb.extend({a: 1, b: 1}, {b: 2})
+* `Return` {a: 1, b: 2}
 
+### cb.cloneObject()
+* `Parámetros` 1. Objeto
+* `Acción` Clona un objeto
+* `Ejemplo` cb.cloneObject({xtype: 'div', text: 'Prueba'})
+* `Return` El mismo objeto clonado
 
-
+### cb.cloneArray()
+* `Parámetros` 1. Array
+* `Acción` Clona un array
+* `Ejemplo` cb.cloneArray(['uno', 'dos', 'tres'])
+* `Return` El mismo array clonado
 
 
 
