@@ -220,7 +220,7 @@ cb.effect('#id-capa-a-animar', {<br>
 6. Función Callback (opcional)
 * `Acción` Envía un archivo a un Store pudiendo mostrar el progreso en un progressbar y pasarle valores 'extras'
 `Ejemplo`<br>
-* `Form view`<br>
+* `Form View`<br>
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;xtype: 'input',<br>
 &nbsp;&nbsp;&nbsp;&nbsp;type: 'file',<br>
@@ -252,7 +252,7 @@ cb.effect('#id-capa-a-animar', {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
 
-* `Action function controller`<br>
+* `Action function Controller`<br>
 cb.fileUpload(cb.getConfig('temp_image_file'), 'nombre_modulo', 'nombre_store', '#id-prog-fileupload', {action: 'fileupload'}, function(r){<br>
 &nbsp;&nbsp;&nbsp;&nbsp;if(r == 'true'){<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$('#id-prog-fileupload').find('.progress-bar').css('width', '100%');<br>
@@ -262,3 +262,16 @@ cb.fileUpload(cb.getConfig('temp_image_file'), 'nombre_modulo', 'nombre_store', 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;alert('error');<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 });<br>
+
+* `Save file Store`<br>
+if($data['action'] == 'imageupload'){<br>
+&nbsp;&nbsp;&nbsp;&nbsp;if($_FILES['file']){<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(copy($_FILES['file']['tmp_name'], $_FILES['file']['name'])){<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;die('true');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}else{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;die('false');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+}<br>
+
+
