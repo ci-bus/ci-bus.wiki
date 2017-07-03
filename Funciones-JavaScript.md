@@ -37,7 +37,7 @@ cb.loadAll([<br>
 ### cb.define()
 * `Parámetros` 1. Objeto con definiciones
 * `Acción` Crea un controlador, store, vista o componente de vista
-* `Ejemplos` Controller [View](https://github.com/ci-bus/ci-bus/wiki/Vistas) Store
+* `Ejemplos` [Controller](https://github.com/ci-bus/ci-bus/wiki/Controladores) [View](https://github.com/ci-bus/ci-bus/wiki/Vistas) Store
 
 ### cb.setDinamicValue()
 * `Parámetros` 1. Objeto a modificar, 2. Nombre atributo, 3. Valor atributo, 4. Niveles
