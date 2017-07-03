@@ -269,4 +269,10 @@ if($data['action'] == 'imageupload'){<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
 
+### cb.isNode()
+* `Parámetros` 1. Objeto
+* `Return` True si es un nodo, false si no lo es
 
+### cb.isElement()
+* `Parámetros` 1. Objeto
+* `Return` True si es un elemento html, false si no lo es
