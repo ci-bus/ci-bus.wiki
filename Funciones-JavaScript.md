@@ -195,14 +195,15 @@ cb.popup({<br>
 ### cb.effect()
 * `Parámetros` 1. Elemento html o puntero, 2. Objeto con configuración
 * `Acción` Aplica un efecto de entrada o salida según la configuración
-* `Ejemplo`
-cb.effect('#id-capa-a-animar', {
-&nbsp;&nbsp;&nbsp;&nbsp;type: 'flipout',
-&nbsp;&nbsp;&nbsp;&nbsp;dire: 'down',
-&nbsp;&nbsp;&nbsp;&nbsp;fn: function(){
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$(this).remove();
-&nbsp;&nbsp;&nbsp;&nbsp;}
-});
+* `Ejemplo`<br>
+cb.effect('#id-capa-a-animar', {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;type: 'flipout',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;dire: 'down',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;fn: function(){<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$(this).remove();<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+});<br>
+<br>
 * `Configuraciones aceptadas`<br>
 `type` : 'fadein' || 'fadeout' || 'flipin' || 'flipout'<br>
 `dire` : 'up' || 'right' || 'down' || 'left'<br>
@@ -210,5 +211,4 @@ cb.effect('#id-capa-a-animar', {
  `fun` : function(){ alert('end'); }<br>
 
 ### cb.fileUpload()
-
 
