@@ -204,10 +204,10 @@ cb.effect('#id-capa-a-animar', {
 &nbsp;&nbsp;&nbsp;&nbsp;}
 });
 * `Configuraciones aceptadas`
-`type` : 'fadein' || 'fadeout' || 'flipin' || 'flipout'
-`dire` : 'up' || 'right' || 'down' || 'left'
- `vel` : 'fast' || 'slow' || Milisegundos
- `fun` : function(){ alert('end'); }
+`type` : 'fadein' || 'fadeout' || 'flipin' || 'flipout'<br>
+`dire` : 'up' || 'right' || 'down' || 'left'<br>
+ `vel` : 'fast' || 'slow' || Milisegundos<br>
+ `fun` : function(){ alert('end'); }<br>
 
 ### cb.fileUpload()
 
