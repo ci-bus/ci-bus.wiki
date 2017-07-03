@@ -224,11 +224,6 @@ cb.effect('#id-capa-a-animar', {<br>
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;xtype: 'input',<br>
 &nbsp;&nbsp;&nbsp;&nbsp;type: 'file',<br>
-&nbsp;&nbsp;&nbsp;&nbsp;pull: 'left',<br>
-&nbsp;&nbsp;&nbsp;&nbsp;id: 'userimageinput',<br>
-&nbsp;&nbsp;&nbsp;&nbsp;name: 'userimageinput',<br>
-&nbsp;&nbsp;&nbsp;&nbsp;text: 'Cambiar imagen',<br>
-&nbsp;&nbsp;&nbsp;&nbsp;size: 'small',<br>
 &nbsp;&nbsp;&nbsp;&nbsp;listener: {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;change: function(evt){<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;var file = evt.target.files[0];<br>
