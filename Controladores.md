@@ -37,7 +37,7 @@ Info parámetros
 
 Para cargar varias vistas, stores, etc al mismo tiempo ejecutar
 
-    cb.load([
+    cb.loadAll([
         ['store', 'test', 'test'],
         ['view', 'test']
     ], function(){
