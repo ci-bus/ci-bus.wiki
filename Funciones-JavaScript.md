@@ -186,3 +186,29 @@ cb.popup({<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;html: 'Contenido popup'<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}]<br>
 })
+
+### cb.verticalCenter()
+* `Parámetros` 1. Elemento html o puntero, 2. Numero Offset
+* `Acción` Aplica un margin-top para que el objeto se muestre centrado verticalmente
+* `Ejemplo` cb.verticalCenter('#id-capa-test', 100)
+
+### cb.effect()
+* `Parámetros` 1. Elemento html o puntero, 2. Objeto con configuración
+* `Acción` Aplica un efecto de entrada o salida según la configuración
+* `Ejemplo`
+cb.effect('#id-capa-a-animar', {
+&nbsp;&nbsp;&nbsp;&nbsp;type: 'flipout',
+&nbsp;&nbsp;&nbsp;&nbsp;dire: 'down',
+&nbsp;&nbsp;&nbsp;&nbsp;fn: function(){
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$(this).remove();
+&nbsp;&nbsp;&nbsp;&nbsp;}
+});
+* `Configuraciones aceptadas`
+`type` : 'fadein' || 'fadeout' || 'flipin' || 'flipout'
+`dire` : 'up' || 'right' || 'down' || 'left'
+ `vel` : 'fast' || 'slow' || Milisegundos
+ `fun` : function(){ alert('end'); }
+
+### cb.fileUpload()
+
+
