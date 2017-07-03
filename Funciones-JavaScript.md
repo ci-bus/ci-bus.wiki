@@ -218,8 +218,9 @@ cb.effect('#id-capa-a-animar', {<br>
 4. String puntero a un progressbar (opcional),<br>
 5. Object valores que se pasan al Store (opcional),<br>
 6. Función Callback (opcional)
-* `Acción` Envía un archivo a un Store pudiendo mostrar el progreso en un progressbar y pasarle valores 'extras'
-`Ejemplo`<br>
+* `Acción` Envía un archivo a un Store pudiendo mostrar el progreso en un progressbar y pasarle valores 'extras'<br>
+## `Ejemplo subida de una imagen`<br>
+
 * `Form View`<br>
 {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;xtype: 'input',<br>
