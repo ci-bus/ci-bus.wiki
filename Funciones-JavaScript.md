@@ -180,13 +180,11 @@ cb.popup({<br>
 		},{<br>
 			xtype: 'div',<br>
 			size: 19,<br>
-			store: 'home',<br>
-			field: 'alerta_compra',<br>
-			text: 'Titulo popup',<br>
+			html: 'Titulo popup',<br>
 			cls: 'text-center'<br>
 		}]<br>
 	},{<br>
 		xtype: 'body',<br>
 		html: 'Contenido popup'<br>
 	}]<br>
-});
+})
