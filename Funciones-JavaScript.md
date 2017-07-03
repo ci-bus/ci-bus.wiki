@@ -279,11 +279,11 @@ if($data['action'] == 'imageupload'){<br>
 
 ### Ci-bus trae jQuery integrado y también contamos con sus funciones [jQuery documentación](https://api.jquery.com)<br>
 
-### .getRecord() //Ampliación de jQuery
+### .getRecord()
 * `Acción` Devuelve el record que se ha usado en cada elemento html
 
-### .getCmp() //Ampliación de jQuery
+### .getCmp()
 * `Acción` Devuelve el Componente
 
-### .getValue() //Ampliación de jQuery
+### .getValue()
 * `Acción` Devuelve su valor
