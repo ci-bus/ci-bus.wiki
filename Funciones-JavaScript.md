@@ -145,46 +145,46 @@ cb.loadAll([<br>
 * `Acción` Crea un panel como un popup
 * `Ejemplo`<br>
 cb.popup({<br>
-	type: 'success',<br>
-	effect: {<br>
-		type: 'flipin',<br>
-		vel: 'fast',<br>
-		dire: 'down'<br>
-	},<br>
-	offsetTop: 100,<br>
-	css: {<br>
-		'max-width': 400<br>
-	},<br>
-	items: [{<br>
-		xtype: 'head',<br>
-		css: {'min-height': 40},<br>
-		items: [{<br>
-			xtype: 'span',<br>
-			glyphicon: 'remove',<br>
-			cls: 'pull-right',<br>
-			css: {<br>
-				cursor: 'pointer',<br>
-				'padding-top': 4<br>
-			},<br>
-			listener: {<br>
-				click: function(){<br>
-					cb.effect($(this).parent().parent(), {<br>
-						type: 'flipout',<br>
-						dire: 'up',<br>
-						fn: function(){<br>
-							$(this).parent().remove();<br>
-						}<br>
-					});<br>
-				}<br>
-			}<br>
-		},{<br>
-			xtype: 'div',<br>
-			size: 19,<br>
-			html: 'Titulo popup',<br>
-			cls: 'text-center'<br>
-		}]<br>
-	},{<br>
-		xtype: 'body',<br>
-		html: 'Contenido popup'<br>
-	}]<br>
+&nbsp;&nbsp;type: 'success',<br>
+&nbsp;&nbsp;effect: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;type: 'flipin',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;vel: 'fast',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;dire: 'down'<br>
+&nbsp;&nbsp;},<br>
+&nbsp;&nbsp;offsetTop: 100,<br>
+&nbsp;&nbsp;css: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;'max-width': 400<br>
+&nbsp;&nbsp;},<br>
+&nbsp;&nbsp;items: [{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'head',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;css: {'min-height': 40},<br>
+&nbsp;&nbsp;&nbsp;&nbsp;items: [{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'span',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;glyphicon: 'remove',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cls: 'pull-right',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;css: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cursor: 'pointer',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'padding-top': 4<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;},<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;listener: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;click: function(){<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cb.effect($(this).parent().parent(), {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;type: 'flipout',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dire: 'up',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fn: function(){<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$(this).parent().remove();<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;});<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;},{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'div',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;size: 19,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;html: 'Titulo popup',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cls: 'text-center'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}]<br>
+&nbsp;&nbsp;},{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;xtype: 'body',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;html: 'Contenido popup'<br>
+&nbsp;&nbsp;}]<br>
 })
