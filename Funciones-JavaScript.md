@@ -253,21 +253,12 @@ cb.effect('#id-capa-a-animar', {<br>
 }<br>
 
 * `Action function controller`<br>
-cb.fileUpload(img, 'nombre_modulo', 'nombre_store', '#id-prog-fileupload', {action: 'fileupload'}, function(r){<br>
-&nbsp;&nbsp;&nbsp;&nbsp;if(r == 'true'){<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cb.load('store', 'gotorave', 'users', {'action': 'get_data'});<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$('#prog_save_userpanel').find('.progress-bar').css('width', '100%');<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cb.sto(function(){<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$('#prog_save_userpanel').css('display', 'none').find('.progress-bar').css('width', '0%');<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$(butsave).html('Guardado').addClass('btn-success').removeClass('btn-primary');<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cb.sto(function(){<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$(butsave).html('Guardar cambios').addClass('btn-primary').removeClass('btn-success');<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}, 3000);<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}, 600);<br>
-&nbsp;&nbsp;&nbsp;&nbsp;}else{<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$('#prog_save_userpanel').css('display', 'none').find('.progress-bar').css('width', '0%');<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$(butsave).html('Guardar cambios');<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ctr.showPopup('No se ha podido cargar la imagen');<br>
-&nbsp;&nbsp;&nbsp;&nbsp;}<br>
-&nbsp;&nbsp;&nbsp;&nbsp;ctr.saving_userpanel = false;<br>
-});<br>
+cb.fileUpload(img, 'nombre_modulo', 'nombre_store', '#id-prog-fileupload', {action: 'fileupload'}, function(r){
+    if(r == 'true'){
+        $('#id-prog-fileupload').find('.progress-bar').css('width', '100%');
+        alert('subido ok');
+    }else{
+        $('#id-prog-fileupload').css('display', 'none').find('.progress-bar').css('width', '0%');
+        alert('error');
+    }
+});
