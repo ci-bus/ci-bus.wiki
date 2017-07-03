@@ -144,55 +144,49 @@ cb.loadAll([<br>
 * `Parámetros` 1. Objeto (Definiciones para el popup)
 * `Acción` Crea un panel como un popup
 * `Ejemplo`<br>
-cb.popup({
-	type: 'success',
-	effect: {
-		type: 'flipin',
-		vel: 'fast',
-		dire: 'down'
-	},
-	offsetTop: 100,
-	css: {
-		'max-width': 400
-	},
-	items: [{
-		xtype: 'head',
-		css: {'min-height': 40},
-		store: 'home',
-		field: 'alerta_compra',
-		items: [{
-			xtype: 'span',
-			glyphicon: 'remove',
-			cls: 'pull-right',
-			css: {
-				cursor: 'pointer',
-				'padding-top': 4
-			},
-			listener: {
-				click: function(){
-					cb.effect($(this).parent().parent(), {
-						type: 'flipout',
-						dire: 'up',
-						fn: function(){
-							$(this).parent().remove();
-						}
-					});
-				}
-			}
-		},{
-			xtype: 'div',
-			size: 19,
-			store: 'home',
-			field: 'alerta_compra',
-			text: '{titulo_popup}',
-			cls: 'text-center'
-		}]
-	},{
-		store: 'home',
-		field: 'alerta_compra',
-		xtype: 'body',
-		store: 'home',
-		field: 'alerta_compra',
-		html: '{contenido_popup}'
-	}]
+cb.popup({<br>
+	type: 'success',<br>
+	effect: {<br>
+		type: 'flipin',<br>
+		vel: 'fast',<br>
+		dire: 'down'<br>
+	},<br>
+	offsetTop: 100,<br>
+	css: {<br>
+		'max-width': 400<br>
+	},<br>
+	items: [{<br>
+		xtype: 'head',<br>
+		css: {'min-height': 40},<br>
+		items: [{<br>
+			xtype: 'span',<br>
+			glyphicon: 'remove',<br>
+			cls: 'pull-right',<br>
+			css: {<br>
+				cursor: 'pointer',<br>
+				'padding-top': 4<br>
+			},<br>
+			listener: {<br>
+				click: function(){<br>
+					cb.effect($(this).parent().parent(), {<br>
+						type: 'flipout',<br>
+						dire: 'up',<br>
+						fn: function(){<br>
+							$(this).parent().remove();<br>
+						}<br>
+					});<br>
+				}<br>
+			}<br>
+		},{<br>
+			xtype: 'div',<br>
+			size: 19,<br>
+			store: 'home',<br>
+			field: 'alerta_compra',<br>
+			text: 'Titulo popup',<br>
+			cls: 'text-center'<br>
+		}]<br>
+	},{<br>
+		xtype: 'body',<br>
+		html: 'Contenido popup'<br>
+	}]<br>
 });
