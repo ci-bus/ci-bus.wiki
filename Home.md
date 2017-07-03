@@ -11,3 +11,5 @@ Apolla el desarrollo de este framework [Click aquí para hacer un donativo](http
 [3. Controladores](https://github.com/ci-bus/ci-bus/wiki/Controladores)
 
 [4. Vistas](https://github.com/ci-bus/ci-bus/wiki/Vistas)
+
+[4. Funciones JavaScript](https://github.com/ci-bus/ci-bus/wiki/Vistas)
