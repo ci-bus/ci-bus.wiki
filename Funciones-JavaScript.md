@@ -203,7 +203,7 @@ cb.effect('#id-capa-a-animar', {
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$(this).remove();
 &nbsp;&nbsp;&nbsp;&nbsp;}
 });
-* `Configuraciones aceptadas`
+* `Configuraciones aceptadas`<br>
 `type` : 'fadein' || 'fadeout' || 'flipin' || 'flipout'<br>
 `dire` : 'up' || 'right' || 'down' || 'left'<br>
  `vel` : 'fast' || 'slow' || Milisegundos<br>
