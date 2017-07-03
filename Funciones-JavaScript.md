@@ -112,7 +112,87 @@ cb.loadAll([<br>
 * `Ejemplo` cb.cloneArray(['uno', 'dos', 'tres'])
 * `Return` El mismo array clonado
 
+### cb.common_prop()
+* `Parámetros` 1. Elemento html o puntero, 2. Objeto (propiedades)
+* `Acción` Aplica propiedades a un elemento como border, padding, listener...
+* `Ejemplo` cb.common_prop('#id-elemento', {background: 'red', click: function(){alert('oks');}})
+* `Return` El elemento o puntero
+* `Info` Listado de propiedades comunes
 
+### cb.strpos()
+* `Parámetros` 1. Texto, 2. Palabra
+* `Acción` Busca una palabra en un texto
+* `Ejemplo` cb.strpos('Esto es un texto', 'un')
+* `Return` Posición de la palabra en el texto o false si no la encuentra
 
+### cb.enable()
+* `Parámetros` 1. Elemento html o puntero
+* `Acción` Elimina el attributo disable
+* `Ejemplo` cb.enable('#input-test')
 
+### cb.disable()
+* `Parámetros` 1. Elemento html o puntero
+* `Acción` Añade el attributo disable
+* `Ejemplo` cb.disable('#input-test')
 
+### cb.sto()
+* `Parámetros` 1. function, 2. time (millisecond)
+* `Acción` setTimeout()
+* `Ejemplo` cb.sto(function(){alert('oks')}, 2000)
+
+### cb.popup()
+* `Parámetros` 1. Objeto (Definiciones para el popup)
+* `Acción` Crea un panel como un popup
+* `Ejemplo`<br>
+cb.popup({
+	type: 'success',
+	effect: {
+		type: 'flipin',
+		vel: 'fast',
+		dire: 'down'
+	},
+	offsetTop: 100,
+	css: {
+		'max-width': 400
+	},
+	items: [{
+		xtype: 'head',
+		css: {'min-height': 40},
+		store: 'home',
+		field: 'alerta_compra',
+		items: [{
+			xtype: 'span',
+			glyphicon: 'remove',
+			cls: 'pull-right',
+			css: {
+				cursor: 'pointer',
+				'padding-top': 4
+			},
+			listener: {
+				click: function(){
+					cb.effect($(this).parent().parent(), {
+						type: 'flipout',
+						dire: 'up',
+						fn: function(){
+							$(this).parent().remove();
+						}
+					});
+				}
+			}
+		},{
+			xtype: 'div',
+			size: 19,
+			store: 'home',
+			field: 'alerta_compra',
+			text: '{titulo_popup}',
+			cls: 'text-center'
+		}]
+	},{
+		store: 'home',
+		field: 'alerta_compra',
+		xtype: 'body',
+		store: 'home',
+		field: 'alerta_compra',
+		html: '{contenido_popup}'
+	}]
+});
