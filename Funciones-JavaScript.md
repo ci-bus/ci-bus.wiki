@@ -234,7 +234,7 @@ cb.effect('#id-capa-a-animar', {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;var file = evt.target.files[0];<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(file && file.type && file.type.substr(0, 5)=='image')<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cb.setConfig('user_image_file', file);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cb.setConfig('temp_image_file', file);<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;var tgt = evt.target || window.event.srcElement,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;files = tgt.files;<br>
 				<br>
@@ -253,12 +253,13 @@ cb.effect('#id-capa-a-animar', {<br>
 }<br>
 
 * `Action function controller`<br>
-cb.fileUpload(img, 'nombre_modulo', 'nombre_store', '#id-prog-fileupload', {action: 'fileupload'}, function(r){
-    if(r == 'true'){
-        $('#id-prog-fileupload').find('.progress-bar').css('width', '100%');
-        alert('subido ok');
-    }else{
-        $('#id-prog-fileupload').css('display', 'none').find('.progress-bar').css('width', '0%');
-        alert('error');
-    }
-});
+cb.fileUpload(cb.getConfig('temp_image_file'), 'nombre_modulo', 'nombre_store', '#id-prog-fileupload', {action: 'fileupload'}, function(r){<br>
+&nbsp;&nbsp;&nbsp;&nbsp;if(r == 'true'){<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$('#id-prog-fileupload').find('.progress-bar').css('width', '100%');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;alert('subido ok');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}else{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$('#id-prog-fileupload').css('display', 'none').find('.progress-bar').css('width', '0%');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;alert('error');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+});<br>
+
