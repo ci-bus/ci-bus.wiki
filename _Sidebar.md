@@ -7,3 +7,5 @@
 [Controladores](https://github.com/ci-bus/ci-bus/wiki/Controladores)
 
 [Vistas](https://github.com/ci-bus/ci-bus/wiki/Vistas)
+
+[Funciones JavaScript](https://github.com/ci-bus/ci-bus/wiki/Funciones-JavaScript)
