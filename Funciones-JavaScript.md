@@ -276,3 +276,14 @@ if($data['action'] == 'imageupload'){<br>
 ### cb.isElement()
 * `Parámetros` 1. Objeto
 * `Return` True si es un elemento html, false si no lo es
+
+### Ci-bus trae jQuery integrado y también contamos con sus funciones [jQuery documentación](https://api.jquery.com)<br>
+
+### .getRecord() //Ampliación de jQuery
+* `Acción` Devuelve el record que se ha usado en cada elemento html
+
+### .getCmp() //Ampliación de jQuery
+* `Acción` Devuelve el Componente
+
+### .getValue() //Ampliación de jQuery
+* `Acción` Devuelve su valor
