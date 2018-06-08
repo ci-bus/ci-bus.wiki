@@ -1,6 +1,6 @@
-1. Usa el comando git clone https://github.com/ci-bus/ci-bus o descarga en .zip desde [https://github.com/ci-bus/ci-bus](https://github.com/ci-bus/ci-bus)
+1. Usa el comando: git clone https://github.com/ci-bus/ci-bus.git o descarga el .zip desde [https://github.com/ci-bus/ci-bus](https://github.com/ci-bus/ci-bus)
 
-2. Descomprime el contenido del .zip en una carpeta de tu servidor local o web
+2. Copia o descomprime el contenido del .zip en una carpeta de tu servidor local o web
 
 3. Todas las consultas al framework pasan por index.php, esto se hace con el archivo .htaccess, por defecto viene preparado para que funciones si el framework se encuentra en **(servidor local o web)/ci-bus/**
 Si lo tienes en otra carpeta deberás editar el **.htaccess** para que funcione, sino la página quedará en blanco.
