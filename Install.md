@@ -1,4 +1,4 @@
-1. Descargar el .zip con el contenido del framework [Click aquí para descargar](https://www.gotorave.com/ci-bus.zip)
+1. Usa el comando git clone https://github.com/ci-bus/ci-bus o descarga en .zip desde [https://github.com/ci-bus/ci-bus](https://github.com/ci-bus/ci-bus)
 
 2. Descomprime el contenido del .zip en una carpeta de tu servidor local o web
 
