@@ -318,4 +318,9 @@ if($data['action'] == 'imageupload'){<br>
 * `Return` Devuelve el objeto con los datos seteados
 * `Ejemplo` cb.putToObject({a: {b: {c: null}}}, 'test', 'a.b.c'); // Devuelve {a: {b: 'test'}}
 
+### cb.deleteToObject()
+* `Parámetros` 1. Objeto, 2. String Propiedades
+* `Return` Devuelve el objeto con la propiedad eliminada
+* `Ejemplo` cb.deleteToObject({a: {b: {c: 'test'}}}, 'a.b.c'); // Devuelve {a: {b: {}}}
+
 ### Ci-bus trae jQuery integrado y también contamos con sus funciones [jQuery documentación](https://api.jquery.com)<br>
