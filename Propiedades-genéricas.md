@@ -12,7 +12,7 @@
 ### html
 * `Parámetros` 1. Plain html, Objeto, elemnto
 * `Acción` Aplica un html como contenido del elemento
-* `Ejemplo` html: '<p>Test</p>'
+* `Ejemplo` html: '\<p\>Test\</p\>'
 * `Similitud` [http://api.jquery.com/html/](http://api.jquery.com/html/)
 
 ### text
