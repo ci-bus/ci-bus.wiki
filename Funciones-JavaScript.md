@@ -1,16 +1,25 @@
 ### cb.autoname()
-* `Parámetros` Ninguno
-* `Return` Devuelve un string único formado por 'autoname_' y un número
+* `Parámetros` 1. Prefijo (opcional) por defecto es 'autoname'
+* `Return` Devuelve un string único formado por prefijo, '_' y un número
+
+### cb.autoid()
+* `Parámetros` 1. Prefijo (opcional) por defecto es 'autoid'
+* `Return` Devuelve un string único formado por prefijo, '_' y un número
 
 ### cb.ctr()
-* `Parámetros` 1 Nombre del controlador, 2 Nombre de la función, 3 Parámetro
+* `Parámetros` 1. Nombre del controlador, 2. Nombre de la función, 3. Parámetro
 * `Acción` Ejecuta una función de un controlador
 * `Ejemplo` cb.ctr('test_controller', 'test_function', {a: 1, b: 2, c: 'tres'});
 
 ### cb.get()
-* `Parámetros` 1 Tipo = 'view' || 'store' || 'controller' || 'component', 2 Nombre, 3 Dato a coger(opcional)
+* `Parámetros` 1. Tipo = 'view' || 'store' || 'controller' || 'component', 2. Nombre, 3. Dato a coger(opcional)
 * `Return` Puede devolver un objeto, array o función según los parámetros que le pasemos
 * `Ejemplo` cb.get('view', 'test_view', 'items');
+
+### cb.getCmp()
+* `Parámetros` 1. Puntero, xtype o elemento, 2. index (opcional)
+* `Return` Devuelve el elemento html con las funciones javascript y las funciones base
+* `Ejemplo` cb.getCmp('button');
 
 ### cb.send()
 * `Parámetros` 1. Nombre formulario html, 2. Nombre module, 3. Nombre store, 4. Callback function
@@ -97,6 +106,12 @@ cb.loadAll([<br>
 * `Acción` Extiende un objeto a `solo 1 nivel`
 * `Ejemplo` cb.extend({a: 1, b: 1}, {b: 2})
 * `Return` {a: 1, b: 2}
+
+### cb.clone()
+* `Parámetros` 1. Objeto o array
+* `Acción` Clona un objeto o array
+* `Ejemplo` cb.clone({xtype: 'button', text: 'Search'})
+* `Return` El mismo objeto o array clonado
 
 ### cb.cloneObject()
 * `Parámetros` 1. Objeto
@@ -276,5 +291,21 @@ if($data['action'] == 'imageupload'){<br>
 ### cb.isElement()
 * `Parámetros` 1. Objeto
 * `Return` True si es un elemento html, false si no lo es
+
+### cb.getStore()
+* `Parámetros` 1. Nombre del store, 2. Nombre del field (opcional)
+* `Return` Sin field devuelve el store con sus funciones, con field devuelve los datos.
+
+### cb.getView()
+* `Parámetros` 1. Nombre de la vista, 2. Nombre de la propiedad (opcional)
+* `Return` Devuelve la vista o su propiedad
+
+### cb.getController()
+* `Parámetros` 1. Nombre del controlador, 2. Nombre de la propiedad o función (opcional)
+* `Return` Devuelve el controlador o su propiedad
+
+### cb.getComponent()
+* `Parámetros` 1. Nombre del componente personalizado, 2. Nombre de la propiedad (opcional)
+* `Return` Devuelve el componente o su propiedad
 
 ### Ci-bus trae jQuery integrado y también contamos con sus funciones [jQuery documentación](https://api.jquery.com)<br>
