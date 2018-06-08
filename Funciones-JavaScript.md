@@ -311,10 +311,11 @@ if($data['action'] == 'imageupload'){<br>
 ### cb.fetchFromObject()
 * `Parámetros` 1. Objeto, 2. String Propiedades
 * `Return` Devuelve la propiedad de un objeto
-* `Ejemplo`
-{
-var a = {b: {c: 'test'}};
-cb.fetchFromObject(a, 'b.c'); // Devuelve: 'test'
-}
+* `Ejemplo` cb.fetchFromObject({a: {b: {c: 'test'}}}, 'a.b.c'); // Devuelve 'test'
+
+### cb.putToObject()
+* `Parámetros` 1. Objeto, 2. Datos, 3. String Propiedades
+* `Return` Devuelve el objeto con los datos seteados
+* `Ejemplo` cb.putToObject({a: {b: {c: null}}}, 'test', 'a.b.c'); // Devuelve {a: {b: 'test'}}
 
 ### Ci-bus trae jQuery integrado y también contamos con sus funciones [jQuery documentación](https://api.jquery.com)<br>
