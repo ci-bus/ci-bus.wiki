@@ -13,4 +13,5 @@ Apolla el desarrollo de este framework [Click aquí para hacer un donativo](http
 [4. Vistas](https://github.com/ci-bus/ci-bus/wiki/Vistas)
 
 [5. Funciones JavaScript](https://github.com/ci-bus/ci-bus/wiki/Funciones-JavaScript)
+
 [6. Propiedades genéricas](https://github.com/ci-bus/ci-bus/wiki/Propiedades-gen%C3%A9ricas)
