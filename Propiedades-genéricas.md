@@ -46,7 +46,7 @@
 
 ### pull
 * `Parámetros` 1. Texto left o right
-* `Acción` Añade una clase al elemento pull-left o pull-right
+* `Acción` Añade la clase pull-left o pull-right al elemento
 
 ### eventos
 * `Parámetros` 1. Función
