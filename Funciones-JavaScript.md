@@ -18,7 +18,7 @@
 
 ### cb.getCmp()
 * `Parámetros` 1. Puntero, xtype o elemento, 2. index (opcional)
-* `Return` Devuelve el elemento html con las funciones javascript y las funciones base
+* `Return` Devuelve el elemento html con las funciones jQuery y las funciones del componente
 * `Ejemplo` cb.getCmp('button');
 
 ### cb.send()
