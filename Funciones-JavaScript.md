@@ -308,4 +308,13 @@ if($data['action'] == 'imageupload'){<br>
 * `Parámetros` 1. Nombre del componente personalizado, 2. Nombre de la propiedad (opcional)
 * `Return` Devuelve el componente o su propiedad
 
+### cb.fetchFromObject()
+* `Parámetros` 1. Objeto, 2. String Propiedades
+* `Return` Devuelve la propiedad de un objeto
+* `Ejemplo`
+{
+var a = {b: {c: 'test'}};
+cb.fetchFromObject(a, 'b.c'); // Devuelve: 'test'
+}
+
 ### Ci-bus trae jQuery integrado y también contamos con sus funciones [jQuery documentación](https://api.jquery.com)<br>
