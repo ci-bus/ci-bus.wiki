@@ -28,11 +28,11 @@
 * `Iconos disponibles` [https://glyphicons.bootstrapcheatsheets.com/](https://glyphicons.bootstrapcheatsheets.com/)
 
 ### atributos html
-* `id` `disable` `disabled` `name` `type` `href` `value` `src` `placeholder` `reload` `target`
+* `attr` `id` `disable` `disabled` `name` `type` `href` `value` `src` `placeholder` `reload` `target`
 * `Similitud` [http://api.jquery.com/attr/](http://api.jquery.com/attr/)
 
 ### propiedades css
-* `margin` `padding` `color` `border` `float` `shadow` `size` `weight` `align` `height` `width` `display` `cursor` `background`
+* `css` `margin` `padding` `color` `border` `float` `shadow` `size` `weight` `align` `height` `width` `display` `cursor` `background`
 * `Similitud` [https://api.jquery.com/css/](https://api.jquery.com/css/)
 
 ### hidden
@@ -52,3 +52,7 @@
 * `Parámetros` 1. Función
 * `click` `dblclick` `mouseover` `mouseout` `focus` `blur`
 * `Similitud` [https://api.jquery.com/click/](https://api.jquery.com/click/) [https://api.jquery.com/dblclick/](https://api.jquery.com/dblclick/) [https://api.jquery.com/mouseover/](https://api.jquery.com/mouseover/) [https://api.jquery.com/mouseout/](https://api.jquery.com/mouseout/) [https://api.jquery.com/focus/](https://api.jquery.com/focus/) [https://api.jquery.com/blur/](https://api.jquery.com/blur/)
+
+### listener
+* `Parámetros` 1. Objeto con definiciones de eventos
+* `Similitud` [http://api.jquery.com/on/](http://api.jquery.com/on/)
