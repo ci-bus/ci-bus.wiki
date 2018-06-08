@@ -76,7 +76,7 @@ cb.loadAll([<br>
 ### cb.setMissingDinamicValue()
 * `Info` Esta función es igual a `cb.setDinamicValue()` con la diferencia de que no reemplaza valores ya asignados
 
-### cb.storeSet()
+### cb.setValue()
 * `Parámetros` 1. Elemento html o puntero, 2. Valor o elemento html
 * `Acción` Si es un input aplica el valor como `value` sino, lo aplica como html
 * `Ejemplo` cb.storeSet('#id-elemento', 'example')
