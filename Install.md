@@ -8,5 +8,3 @@ Si lo tienes en otra carpeta deberás editar el **.htaccess** para que funcione,
 4. Configura la base de datos mysql, controlador que carga por defecto, título de la página y otras configuraciones opcionales en el archivo **/core/config.php**
 
 5. Abre un terminal o cmd, apunta a la carpeta ci-bus y ejecuta **bower install** para instalar jquery y bootstrap
-
-6. Disfruta
