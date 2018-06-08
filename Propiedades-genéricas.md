@@ -23,7 +23,7 @@
 
 ### glyphicon
 * `Parámetros` 1. Texto icono
-* `Acción` Añade un icono de boostrap
+* `Acción` Añade un icono de bootstrap
 * `Ejemplo` glyphicon: 'plus'
 * `Iconos disponibles` [https://glyphicons.bootstrapcheatsheets.com/](https://glyphicons.bootstrapcheatsheets.com/)
 
