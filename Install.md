@@ -1,4 +1,5 @@
-1. Usa el comando: git clone https://github.com/ci-bus/ci-bus.git o descarga el .zip desde [https://github.com/ci-bus/ci-bus](https://github.com/ci-bus/ci-bus)
+1. Abre un terminal o cmd y ejecuta: `git clone https://github.com/ci-bus/ci-bus.git`
+o descarga el .zip desde [https://github.com/ci-bus/ci-bus](https://github.com/ci-bus/ci-bus)
 
 2. Copia o descomprime el contenido del .zip en una carpeta de tu servidor local o web
 
