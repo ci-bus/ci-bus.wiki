@@ -26,3 +26,29 @@
 * `Acción` Añade un icono de boostrap
 * `Ejemplo` glyphicon: 'plus'
 * `Iconos disponibles` [https://glyphicons.bootstrapcheatsheets.com/](https://glyphicons.bootstrapcheatsheets.com/)
+
+### atributos html
+* `id` `disable` `disabled` `name` `type` `href` `value` `src` `placeholder` `reload` `target`
+* `Similitud` [http://api.jquery.com/attr/](http://api.jquery.com/attr/)
+
+### propiedades css
+* `margin` `padding` `color` `border` `float` `shadow` `size` `weight` `align` `height` `width` `display` `cursor` `background`
+* `Similitud` [https://api.jquery.com/css/](https://api.jquery.com/css/)
+
+### hidden
+* `Parámetros` 1. true o false
+* `Acción` Oculta o muestra el elemento
+* `Similitud` [http://api.jquery.com/hide/](http://api.jquery.com/hide/) [http://api.jquery.com/show/](http://api.jquery.com/show/)
+
+### badge
+* `Parámetros` 1. Texto para el badge
+* `Acción` Añade un badge al elemento con el texto definido
+
+### pull
+* `Parámetros` 1. Texto left o right
+* `Acción` Añade una clase al elemento pull-left o pull-right
+
+### eventos
+* `Parámetros` 1. Función
+* `click` `dblclick` `mouseover` `mouseout` `focus` `blur`
+* `Similitud` [https://api.jquery.com/click/](https://api.jquery.com/click/) [https://api.jquery.com/dblclick/](https://api.jquery.com/dblclick/) [https://api.jquery.com/mouseover/](https://api.jquery.com/mouseover/) [https://api.jquery.com/mouseout/](https://api.jquery.com/mouseout/) [https://api.jquery.com/focus/](https://api.jquery.com/focus/) [https://api.jquery.com/blur/](https://api.jquery.com/blur/)
