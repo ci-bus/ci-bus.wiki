@@ -15,7 +15,7 @@ Los controladores se encuentran en la carpeta controller, dentro de la carpeta d
 
 Para que este controlador sea el que cargue por defecto hay que editar `/core/config.php`
 
-Para cargarlo manualmente añade a la url de ci-bus `/nombre_del_controlador`
+Para cargarlo manualmente añade a la url de ci-bus `/nombre_del_modulo`, por defecto cargará el controlador que se llama igual que el módulo
 
 La función __onLoad__ se ejecuta cuando el controlador ha sido cargado, __es buen momento para cargar store y view__
 
