@@ -1,7 +1,5 @@
 __[ Bienvenido a la wiki de Ci-bus ]__
 
-Apolla el desarrollo de este framework [Click aquí para hacer un donativo](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=WBPDLUN6JUYRA)
-
 **Indice**
 
 [1. Instalación](https://github.com/ci-bus/ci-bus/wiki/Install)
