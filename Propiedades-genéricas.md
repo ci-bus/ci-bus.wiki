@@ -10,7 +10,7 @@
 * `Similitud` [https://api.jquery.com/addClass/](https://api.jquery.com/addClass/)
 
 ### html
-* `Parámetros` 1. Plain html, Objeto, elemnto
+* `Parámetros` 1. Plain html, Objeto, elemento
 * `Acción` Aplica un html como contenido del elemento
 * `Ejemplo` html: '\<p\>Test\</p\>'
 * `Similitud` [http://api.jquery.com/html/](http://api.jquery.com/html/)
@@ -18,7 +18,7 @@
 ### text
 * `Parámetros` 1. Plain html, Objeto, elemnto
 * `Acción` Añade un texto plano o html al contenido del elemento
-* `Ejemplo` html: 'Plain text'
+* `Ejemplo` text: 'Plain text'
 * `Similitud` [http://api.jquery.com/append/](http://api.jquery.com/append/)
 
 ### glyphicon
